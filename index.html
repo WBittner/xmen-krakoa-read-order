@@ -793,7 +793,7 @@
 </ul><div class="series">X-Men 12</div>
 
 </div><div class="series-anchor expanded"><ul>
-                                <li class="issue" data-url="https://read.marvel.com/#/book/55417">
+                                <li class="issue" data-url="https://www.marvelcomicsapp.com/viewer/32721">
                                     <img src="http://i.annihil.us/u/prod/marvel/i/mg/c/03/5f651095f1537.jpg" loading="lazy" class="lazy-image">
                                     <span class="issue-number">1</span>
                                 </li>
@@ -863,7 +863,7 @@
 </ul><div class="series">X-Men 13</div>
 
 </div><div class="series-anchor expanded"><ul>
-                                <li class="issue" data-url="https://read.marvel.com/#/book/55574">
+                                <li class="issue" data-url="https://www.marvelcomicsapp.com/viewer/32776">
                                     <img src="http://i.annihil.us/u/prod/marvel/i/mg/a/03/60196808e5b52.jpg" loading="lazy" class="lazy-image">
                                     <span class="issue-number">1</span>
                                 </li>
@@ -938,7 +938,7 @@
 </ul><div class="series">Excalibur 15</div>
 
 </div><div class="series-anchor expanded"><ul>
-                                <li class="issue" data-url="https://read.marvel.com/#/book/55715">
+                                <li class="issue" data-url="https://www.marvelcomicsapp.com/viewer/32811">
                                     <img src="http://i.annihil.us/u/prod/marvel/i/mg/7/f0/601afd400bb22.jpg" loading="lazy" class="lazy-image">
                                     <span class="issue-number">1</span>
                                 </li>
@@ -1158,16 +1158,18 @@
 </ul><div class="series">King in Black: Marauders (2020) 1</div>
 
 </div><div class="series-anchor expanded"><ul>
-                                        <li class="issue" data-url="https://read.marvel.com/#/book/56173">
+                                        <li class="issue">
                                             <img src="http://i.annihil.us/u/prod/marvel/i/mg/6/20/6026d16e52bf4.jpg" loading="lazy" class="lazy-image">
                                             <span class="issue-number">18</span>
                                         </li>
 
-                                        <li class="issue" data-url="https://read.marvel.com/#/book/56417">
+                                        <li class="issue">
                                             <img src="http://i.annihil.us/u/prod/marvel/i/mg/9/50/605cee70f2d45.jpg" loading="lazy" class="lazy-image">
                                             <span class="issue-number">19</span>
                                         </li>
 </ul><div class="series">Savage Avengers 18-19</div>
+
+<p class="series-note">(Not available digitally.)</p>
 
 </div><div class="series-anchor expanded"><ul>
                                         <li class="issue" data-url="https://read.marvel.com/#/book/56154">
@@ -5599,6 +5601,7 @@ document.addEventListener('DOMContentLoaded', (event) => {
 
         let issueElement = e.target.closest('.issue'); // Get the closest .issue parent
         if (!issueElement) return;
+        if (!issueElement.dataset.url) return;
 
         longPressDetected = false; // Reset long press flag
         longPressTimeout = setTimeout(() => {
